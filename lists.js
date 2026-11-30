@@ -56,7 +56,7 @@ window.WORD_LISTS = [
       { w: "judicious",  m: "wise and sensible",                      chunks: "ju|di|cious",    decoys: "sh",
         s: "Saving half your pocket money is a {w} thing to do.",
         tip: "Linked to judge. The sh sound is *ci*, and it ends *cious*, like delicious." },
-      { w: "juggernaut", m: "a huge, heavy lorry",                    chunks: "jug|ger|naut",   decoys: "oh",
+      { w: "juggernaut", m: "a huge lorry, or unstoppable force",                    chunks: "jug|ger|naut",   decoys: "oh",
         s: "A {w} rumbled through the village, rattling every window on the street.",
         tip: "*jug* + *ger* + *naut*: double *g*, and it ends *naut*, as in astronaut." },
       { w: "jugular",    m: "a large vein in the neck",               chunks: "jug|u|lar",      decoys: "eg",
